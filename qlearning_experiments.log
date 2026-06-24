@@ -1,0 +1,112 @@
+2026-06-24 18:26:31 | INFO     | ============================================================
+2026-06-24 18:26:31 | INFO     | Assignment 2 — Q‑Learning on Taxi-v4
+2026-06-24 18:26:31 | INFO     | Log file: /Users/alicihanozdemir/Documents/SpringClassAssignments/CSCN8020/Assignment2/qlearning_experiments.log
+2026-06-24 18:26:31 | INFO     | ============================================================
+2026-06-24 18:26:31 | INFO     | Training started | alpha=0.1, gamma=0.9, epsilon=0.1, max_episodes=5000
+2026-06-24 18:26:31 | INFO     | Episode 500/5000 | Avg Reward (last 100):  -97.10 | Steps: 54
+2026-06-24 18:26:31 | INFO     | Episode 1000/5000 | Avg Reward (last 100):  -11.88 | Steps: 15
+2026-06-24 18:26:31 | INFO     | Episode 1500/5000 | Avg Reward (last 100):   -0.68 | Steps: 31
+2026-06-24 18:26:32 | INFO     | Episode 2000/5000 | Avg Reward (last 100):    0.96 | Steps: 15
+2026-06-24 18:26:32 | INFO     | Episode 2500/5000 | Avg Reward (last 100):    2.75 | Steps: 16
+2026-06-24 18:26:32 | INFO     | Episode 3000/5000 | Avg Reward (last 100):    2.25 | Steps: 19
+2026-06-24 18:26:32 | INFO     | Episode 3500/5000 | Avg Reward (last 100):    2.59 | Steps: 14
+2026-06-24 18:26:32 | INFO     | Episode 4000/5000 | Avg Reward (last 100):    0.91 | Steps: 13
+2026-06-24 18:26:32 | INFO     | Episode 4500/5000 | Avg Reward (last 100):    4.19 | Steps: 9
+2026-06-24 18:26:32 | INFO     | Episode 5000/5000 | Avg Reward (last 100):    2.93 | Steps: 15
+2026-06-24 18:26:32 | INFO     | Training completed | Final Avg Reward (last 100): 2.93
+2026-06-24 18:26:32 | INFO     | 
+############################################################
+2026-06-24 18:26:32 | INFO     | LEARNING RATE EXPERIMENTS
+2026-06-24 18:26:32 | INFO     | ############################################################
+2026-06-24 18:26:32 | INFO     | --- Running LR Experiment: α=0.01 ---
+2026-06-24 18:26:32 | INFO     | Training started | alpha=0.01, gamma=0.9, epsilon=0.1, max_episodes=5000
+2026-06-24 18:26:33 | INFO     | Episode 500/5000 | Avg Reward (last 100): -258.13 | Steps: 200
+2026-06-24 18:26:34 | INFO     | Episode 1000/5000 | Avg Reward (last 100): -228.47 | Steps: 200
+2026-06-24 18:26:35 | INFO     | Episode 1500/5000 | Avg Reward (last 100): -202.13 | Steps: 200
+2026-06-24 18:26:36 | INFO     | Episode 2000/5000 | Avg Reward (last 100): -179.37 | Steps: 200
+2026-06-24 18:26:36 | INFO     | Episode 2500/5000 | Avg Reward (last 100): -160.98 | Steps: 82
+2026-06-24 18:26:37 | INFO     | Episode 3000/5000 | Avg Reward (last 100): -130.09 | Steps: 129
+2026-06-24 18:26:37 | INFO     | Episode 3500/5000 | Avg Reward (last 100): -113.82 | Steps: 126
+2026-06-24 18:26:38 | INFO     | Episode 4000/5000 | Avg Reward (last 100):  -93.81 | Steps: 105
+2026-06-24 18:26:38 | INFO     | Episode 4500/5000 | Avg Reward (last 100):  -75.25 | Steps: 186
+2026-06-24 18:26:38 | INFO     | Episode 5000/5000 | Avg Reward (last 100):  -62.56 | Steps: 12
+2026-06-24 18:26:38 | INFO     | Training completed | Final Avg Reward (last 100): -62.56
+2026-06-24 18:26:38 | INFO     | --- Running LR Experiment: α=0.001 ---
+2026-06-24 18:26:38 | INFO     | Training started | alpha=0.001, gamma=0.9, epsilon=0.1, max_episodes=5000
+2026-06-24 18:26:39 | INFO     | Episode 500/5000 | Avg Reward (last 100): -279.11 | Steps: 200
+2026-06-24 18:26:40 | INFO     | Episode 1000/5000 | Avg Reward (last 100): -269.38 | Steps: 200
+2026-06-24 18:26:41 | INFO     | Episode 1500/5000 | Avg Reward (last 100): -265.29 | Steps: 200
+2026-06-24 18:26:42 | INFO     | Episode 2000/5000 | Avg Reward (last 100): -267.72 | Steps: 200
+2026-06-24 18:26:42 | INFO     | Episode 2500/5000 | Avg Reward (last 100): -258.08 | Steps: 150
+2026-06-24 18:26:43 | INFO     | Episode 3000/5000 | Avg Reward (last 100): -252.03 | Steps: 200
+2026-06-24 18:26:44 | INFO     | Episode 3500/5000 | Avg Reward (last 100): -250.89 | Steps: 200
+2026-06-24 18:26:45 | INFO     | Episode 4000/5000 | Avg Reward (last 100): -256.51 | Steps: 200
+2026-06-24 18:26:46 | INFO     | Episode 4500/5000 | Avg Reward (last 100): -249.05 | Steps: 200
+2026-06-24 18:26:47 | INFO     | Episode 5000/5000 | Avg Reward (last 100): -250.91 | Steps: 200
+2026-06-24 18:26:47 | INFO     | Training completed | Final Avg Reward (last 100): -250.91
+2026-06-24 18:26:47 | INFO     | --- Running LR Experiment: α=0.2 ---
+2026-06-24 18:26:47 | INFO     | Training started | alpha=0.2, gamma=0.9, epsilon=0.1, max_episodes=5000
+2026-06-24 18:26:47 | INFO     | Episode 500/5000 | Avg Reward (last 100):  -26.29 | Steps: 14
+2026-06-24 18:26:47 | INFO     | Episode 1000/5000 | Avg Reward (last 100):   -2.15 | Steps: 13
+2026-06-24 18:26:47 | INFO     | Episode 1500/5000 | Avg Reward (last 100):    1.77 | Steps: 11
+2026-06-24 18:26:47 | INFO     | Episode 2000/5000 | Avg Reward (last 100):    3.10 | Steps: 13
+2026-06-24 18:26:47 | INFO     | Episode 2500/5000 | Avg Reward (last 100):    2.38 | Steps: 14
+2026-06-24 18:26:47 | INFO     | Episode 3000/5000 | Avg Reward (last 100):    3.22 | Steps: 17
+2026-06-24 18:26:47 | INFO     | Episode 3500/5000 | Avg Reward (last 100):    2.12 | Steps: 16
+2026-06-24 18:26:48 | INFO     | Episode 4000/5000 | Avg Reward (last 100):    2.14 | Steps: 12
+2026-06-24 18:26:48 | INFO     | Episode 4500/5000 | Avg Reward (last 100):    2.49 | Steps: 10
+2026-06-24 18:26:48 | INFO     | Episode 5000/5000 | Avg Reward (last 100):    2.92 | Steps: 18
+2026-06-24 18:26:48 | INFO     | Training completed | Final Avg Reward (last 100): 2.92
+2026-06-24 18:26:48 | INFO     | 
+############################################################
+2026-06-24 18:26:48 | INFO     | EXPLORATION FACTOR EXPERIMENTS
+2026-06-24 18:26:48 | INFO     | ############################################################
+2026-06-24 18:26:48 | INFO     | --- Running Epsilon Experiment: ε=0.2 ---
+2026-06-24 18:26:48 | INFO     | Training started | alpha=0.1, gamma=0.9, epsilon=0.2, max_episodes=5000
+2026-06-24 18:26:48 | INFO     | Episode 500/5000 | Avg Reward (last 100): -117.05 | Steps: 33
+2026-06-24 18:26:49 | INFO     | Episode 1000/5000 | Avg Reward (last 100):  -28.54 | Steps: 7
+2026-06-24 18:26:49 | INFO     | Episode 1500/5000 | Avg Reward (last 100):   -8.54 | Steps: 17
+2026-06-24 18:26:49 | INFO     | Episode 2000/5000 | Avg Reward (last 100):   -7.21 | Steps: 21
+2026-06-24 18:26:49 | INFO     | Episode 2500/5000 | Avg Reward (last 100):   -2.39 | Steps: 14
+2026-06-24 18:26:49 | INFO     | Episode 3000/5000 | Avg Reward (last 100):   -4.10 | Steps: 12
+2026-06-24 18:26:49 | INFO     | Episode 3500/5000 | Avg Reward (last 100):   -8.54 | Steps: 13
+2026-06-24 18:26:49 | INFO     | Episode 4000/5000 | Avg Reward (last 100):   -1.42 | Steps: 14
+2026-06-24 18:26:49 | INFO     | Episode 4500/5000 | Avg Reward (last 100):   -3.27 | Steps: 18
+2026-06-24 18:26:49 | INFO     | Episode 5000/5000 | Avg Reward (last 100):   -4.99 | Steps: 21
+2026-06-24 18:26:49 | INFO     | Training completed | Final Avg Reward (last 100): -4.99
+2026-06-24 18:26:49 | INFO     | --- Running Epsilon Experiment: ε=0.3 ---
+2026-06-24 18:26:49 | INFO     | Training started | alpha=0.1, gamma=0.9, epsilon=0.3, max_episodes=5000
+2026-06-24 18:26:50 | INFO     | Episode 500/5000 | Avg Reward (last 100): -162.61 | Steps: 10
+2026-06-24 18:26:50 | INFO     | Episode 1000/5000 | Avg Reward (last 100):  -38.63 | Steps: 25
+2026-06-24 18:26:51 | INFO     | Episode 1500/5000 | Avg Reward (last 100):  -24.48 | Steps: 27
+2026-06-24 18:26:51 | INFO     | Episode 2000/5000 | Avg Reward (last 100):  -15.62 | Steps: 20
+2026-06-24 18:26:51 | INFO     | Episode 2500/5000 | Avg Reward (last 100):  -16.92 | Steps: 25
+2026-06-24 18:26:51 | INFO     | Episode 3000/5000 | Avg Reward (last 100):  -14.77 | Steps: 24
+2026-06-24 18:26:51 | INFO     | Episode 3500/5000 | Avg Reward (last 100):  -14.64 | Steps: 23
+2026-06-24 18:26:51 | INFO     | Episode 4000/5000 | Avg Reward (last 100):  -15.33 | Steps: 16
+2026-06-24 18:26:51 | INFO     | Episode 4500/5000 | Avg Reward (last 100):  -16.04 | Steps: 22
+2026-06-24 18:26:51 | INFO     | Episode 5000/5000 | Avg Reward (last 100):  -13.23 | Steps: 21
+2026-06-24 18:26:51 | INFO     | Training completed | Final Avg Reward (last 100): -13.23
+2026-06-24 18:26:51 | INFO     | Best configuration determined: α=0.1, ε=0.1 (baseline) with final avg = 2.93
+2026-06-24 18:26:51 | INFO     | 
+############################################################
+2026-06-24 18:26:51 | INFO     | FINAL TRAINING WITH BEST CONFIGURATION
+2026-06-24 18:26:51 | INFO     | alpha=0.1, epsilon=0.1, gamma=0.9
+2026-06-24 18:26:51 | INFO     | ############################################################
+2026-06-24 18:26:51 | INFO     | Training started | alpha=0.1, gamma=0.9, epsilon=0.1, max_episodes=5000
+2026-06-24 18:26:52 | INFO     | Episode 500/5000 | Avg Reward (last 100): -102.15 | Steps: 17
+2026-06-24 18:26:52 | INFO     | Episode 1000/5000 | Avg Reward (last 100):  -11.49 | Steps: 48
+2026-06-24 18:26:52 | INFO     | Episode 1500/5000 | Avg Reward (last 100):   -3.09 | Steps: 18
+2026-06-24 18:26:52 | INFO     | Episode 2000/5000 | Avg Reward (last 100):    2.29 | Steps: 18
+2026-06-24 18:26:53 | INFO     | Episode 2500/5000 | Avg Reward (last 100):    1.58 | Steps: 11
+2026-06-24 18:26:53 | INFO     | Episode 3000/5000 | Avg Reward (last 100):    2.46 | Steps: 17
+2026-06-24 18:26:53 | INFO     | Episode 3500/5000 | Avg Reward (last 100):    2.47 | Steps: 12
+2026-06-24 18:26:53 | INFO     | Episode 4000/5000 | Avg Reward (last 100):    2.37 | Steps: 19
+2026-06-24 18:26:53 | INFO     | Episode 4500/5000 | Avg Reward (last 100):    1.96 | Steps: 25
+2026-06-24 18:26:53 | INFO     | Episode 5000/5000 | Avg Reward (last 100):    3.77 | Steps: 13
+2026-06-24 18:26:53 | INFO     | Training completed | Final Avg Reward (last 100): 3.77
+2026-06-24 18:26:53 | INFO     | Evaluation (10 episodes, epsilon=0) | Avg Reward:    8.50 | Avg Steps: 12.5
+2026-06-24 18:26:53 | INFO     | 
+============================================================
+2026-06-24 18:26:53 | INFO     | Notebook execution completed successfully.
+2026-06-24 18:26:53 | INFO     | ============================================================
